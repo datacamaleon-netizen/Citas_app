@@ -1,12 +1,19 @@
 ﻿using Microsoft.AspNetCore.Mvc;
+using CitasApp.Core.Ports.In;
+using CitasApp.Core.Domain;
 
-namespace Citas_app.Controllers
+public class CitaController : Controller
 {
-    public class CitaController : Controller
+    private readonly IGestionarCitaUseCase _useCase;
+
+    public CitaController(IGestionarCitaUseCase useCase)
     {
-        public IActionResult Index()
-        {
-            return View();
-        }
+        _useCase = useCase;
+    }
+
+    public IActionResult Index(string medico)
+    {
+        var agenda = _useCase.ObtenerAgendaDelMedico(medico);
+        return View(agenda);
     }
 }

@@ -1,3 +1,5 @@
 <Solution>
+  <Project Path="../CitasApp.Core/CitasApp.Core.csproj" Id="4502dcc7-f7f1-4afa-95e8-0178ff1e9c47" />
+  <Project Path="../CitasApp.Infrastructure/CitasApp.Infrastructure.csproj" Id="cfcf510c-7889-41b8-9665-5574496cfc9a" />
   <Project Path="Citas_app.csproj" />
 </Solution>
