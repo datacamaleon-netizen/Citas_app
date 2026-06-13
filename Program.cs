@@ -1,3 +1,8 @@
+using CitasApp.Core.Ports.In;
+using CitasApp.Core.Ports.Out;
+using CitasApp.Core.UseCases;
+using CitasApp.Infrastructure.Adapters.Out;
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
